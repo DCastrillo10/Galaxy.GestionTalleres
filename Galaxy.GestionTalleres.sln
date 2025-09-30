@@ -1,0 +1,82 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Galaxy.GestionTalleres.API", "Galaxy.GestionTalleres.API\Galaxy.GestionTalleres.API.csproj", "{E62B507D-CFD8-42D0-BCDA-EAFFB5456B20}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Galaxy.GestionTalleres.AccesoDatos", "Galaxy.GestionTalleres.AccesoDatos\Galaxy.GestionTalleres.AccesoDatos.csproj", "{59A008F3-B0D1-48B6-B24D-66F7BCE60525}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Galaxy.GestionTalleres.Entidad", "Galaxy.GestionTalleres.Entidad\Galaxy.GestionTalleres.Entidad.csproj", "{3FBCE3D6-F3F3-40BA-886D-A43A275439B1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Galaxy.GestionTalleres.Repositorios", "Galaxy.GestionTalleres.Repositorios\Galaxy.GestionTalleres.Repositorios.csproj", "{3AD17274-8C5D-4BEA-B6A4-397058F7FEFA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Galaxy.GestionTalleres.Negocios", "Galaxy.GestionTalleres.Negocios\Galaxy.GestionTalleres.Negocios.csproj", "{6655C416-BC71-4E79-9E98-2626C81D3A1B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Galaxy.GestionTalleres.Dto", "Galaxy.GestionTalleres.Dto\Galaxy.GestionTalleres.Dto.csproj", "{DA595E80-9D4B-4D01-A6B6-2C371B620386}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Galaxy.GestionTalleres.Comun", "Galaxy.GestionTalleres.Comun\Galaxy.GestionTalleres.Comun.csproj", "{7797EEC1-2E73-4C27-ADE6-8731DF15E72A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01.AccesoDatos", "01.AccesoDatos", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02. Repositorios", "02. Repositorios", "{70BE0C07-594C-43C3-88AD-1B1074A3EB6C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03. Negocios", "03. Negocios", "{28A2AC65-4158-4904-9828-50741A5CE41C}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "04. Comun", "04. Comun", "{41CB3CFB-51AF-428C-A30C-37BCAFE52C46}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "05. Servidor", "05. Servidor", "{1E6D9641-D4E5-4224-9895-A6707D90677E}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "06. Cliente", "06. Cliente", "{7A81D076-4939-4695-9C40-F3967ADE081A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E62B507D-CFD8-42D0-BCDA-EAFFB5456B20}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E62B507D-CFD8-42D0-BCDA-EAFFB5456B20}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E62B507D-CFD8-42D0-BCDA-EAFFB5456B20}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E62B507D-CFD8-42D0-BCDA-EAFFB5456B20}.Release|Any CPU.Build.0 = Release|Any CPU
+		{59A008F3-B0D1-48B6-B24D-66F7BCE60525}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{59A008F3-B0D1-48B6-B24D-66F7BCE60525}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{59A008F3-B0D1-48B6-B24D-66F7BCE60525}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{59A008F3-B0D1-48B6-B24D-66F7BCE60525}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3FBCE3D6-F3F3-40BA-886D-A43A275439B1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3FBCE3D6-F3F3-40BA-886D-A43A275439B1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3FBCE3D6-F3F3-40BA-886D-A43A275439B1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3FBCE3D6-F3F3-40BA-886D-A43A275439B1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3AD17274-8C5D-4BEA-B6A4-397058F7FEFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3AD17274-8C5D-4BEA-B6A4-397058F7FEFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3AD17274-8C5D-4BEA-B6A4-397058F7FEFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3AD17274-8C5D-4BEA-B6A4-397058F7FEFA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6655C416-BC71-4E79-9E98-2626C81D3A1B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6655C416-BC71-4E79-9E98-2626C81D3A1B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6655C416-BC71-4E79-9E98-2626C81D3A1B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6655C416-BC71-4E79-9E98-2626C81D3A1B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA595E80-9D4B-4D01-A6B6-2C371B620386}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA595E80-9D4B-4D01-A6B6-2C371B620386}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA595E80-9D4B-4D01-A6B6-2C371B620386}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA595E80-9D4B-4D01-A6B6-2C371B620386}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7797EEC1-2E73-4C27-ADE6-8731DF15E72A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7797EEC1-2E73-4C27-ADE6-8731DF15E72A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7797EEC1-2E73-4C27-ADE6-8731DF15E72A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7797EEC1-2E73-4C27-ADE6-8731DF15E72A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E62B507D-CFD8-42D0-BCDA-EAFFB5456B20} = {1E6D9641-D4E5-4224-9895-A6707D90677E}
+		{59A008F3-B0D1-48B6-B24D-66F7BCE60525} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{3FBCE3D6-F3F3-40BA-886D-A43A275439B1} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{3AD17274-8C5D-4BEA-B6A4-397058F7FEFA} = {70BE0C07-594C-43C3-88AD-1B1074A3EB6C}
+		{6655C416-BC71-4E79-9E98-2626C81D3A1B} = {28A2AC65-4158-4904-9828-50741A5CE41C}
+		{DA595E80-9D4B-4D01-A6B6-2C371B620386} = {41CB3CFB-51AF-428C-A30C-37BCAFE52C46}
+		{7797EEC1-2E73-4C27-ADE6-8731DF15E72A} = {41CB3CFB-51AF-428C-A30C-37BCAFE52C46}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6238B886-A07A-4904-B847-D7E533C70D30}
+	EndGlobalSection
+EndGlobal
